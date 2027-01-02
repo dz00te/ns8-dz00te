@@ -1,0 +1,21 @@
+{
+  "name": "Homelable",
+  "upstream_name": "Homelable",
+  "description": {
+    "en": "Map your home lab: discover hosts and services on the network with nmap and draw them on an interactive, editable diagram with live status.",
+    "it": "Mappa del tuo home lab: individua host e servizi della rete con nmap e li disegna in un diagramma interattivo e modificabile, con lo stato in tempo reale."
+  },
+  "categories": ["monitoring", "system_administration"],
+  "authors": [
+    {
+      "name": "dz00te",
+      "email": "dz00te@framassa.org"
+    }
+  ],
+  "docs": {
+    "documentation_url": "https://github.com/Pouzor/homelable",
+    "bug_url": "https://github.com/dz00te/ns8-homelable/issues",
+    "code_url": "https://github.com/dz00te/ns8-homelable"
+  },
+  "source": "ghcr.io/dz00te/homelable"
+}
